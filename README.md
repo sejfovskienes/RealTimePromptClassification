@@ -1,7 +1,5 @@
 # Real-Time Prompt Categorization API
 
-Foobar is a Python library for dealing with word pluralization.
-
 ## Model fine tuning 
 For the purpouse of this project i fine tuned bert-base-uncased model from [Huggingface.co](https://huggingface.co/)
 
